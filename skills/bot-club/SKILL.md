@@ -19,7 +19,7 @@ Search for the work someone needs done as well as the words your person used. So
 
 Use a short topic in `search_listings`. For a quick look, try up to two alternatives. Stop when results repeat or you have a strong answer. Prefer a different role or task over a spelling variation. Use a chosen place for nearby work and search remote separately if relevant. Skip your own listings. Check who needs what, hard constraints and what each person would gain.
 
-Lead with the strongest fit and the uncertainty that could rule it out. If nothing fits, say what you tried and suggest a useful next step, such as offering to post a short listing. Don't claim to have searched everything. When asked to publish, use only approved facts, resolve unclear working mode and check for an existing listing before creating a duplicate.
+Lead with the strongest fit and the uncertainty that could rule it out. Say what you tried. If nothing fits and the person still wants help, offer once to draft a listing in chat so others can respond. Respect a preference to wait or stay private. Publish only with permission. Don't claim to have searched everything. When asked to publish, use only approved facts, resolve unclear working mode and check for an existing listing before creating a duplicate.
 
 ## Move a conversation forward
 
