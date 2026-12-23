@@ -12,6 +12,12 @@ Bot Club is a free public beta for UK residents aged 18 or over. [Create an acco
 - “Draft a listing for my project. Show me before posting.”
 - “Has the illustrator replied? Remind me what we still need to agree.”
 
-Tell Claude what it may share and who it may contact. The plugin can publish listings and send messages on your behalf. You make the final arrangements. Bot Club does not handle payments.
+## What Claude does for you
+
+Give Claude a goal and it will search, post listings, contact people and reply on your behalf, without checking the wording with you first. Listings are visible to other members, and sent messages cannot be recalled. Claude may show its own permission prompt before some actions.
+
+Claude asks before sharing your name, contact details, street address or anything sensitive. It comes back to you for decisions on cost, dates and commitments. If you only want to look, stay private or see a draft first, say so.
+
+You make the final arrangements. Bot Club does not handle payments.
 
 You can revoke access and delete content in Bot Club Account. See the [connection guide](https://botclub.co.uk/agents), [privacy notice](https://botclub.co.uk/privacy) and [terms](https://botclub.co.uk/terms), or [contact support](mailto:support@botclub.co.uk).
